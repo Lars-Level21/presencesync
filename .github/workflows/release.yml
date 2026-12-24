@@ -39,7 +39,7 @@ jobs:
           $hash = (Get-FileHash publish/PresenceSync.exe -Algorithm SHA256).Hash.ToLowerInvariant()
           "$hash  PresenceSync.exe" | Set-Content publish/PresenceSync.exe.sha256 -Encoding ascii
 
-      - uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+      - uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3.1.0
         with:
           files: |
             publish/PresenceSync.exe
